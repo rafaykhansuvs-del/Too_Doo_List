@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(125deg, #7c7558, #f4eec5);
+    height: 100vh;
+}
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.todo {
+    width: 100%;
+    max-width: 550px;
+    background: #ffffff;
+    padding: 40px 30px 50px;
+   background: linear-gradient(125deg, #8f8665, #3a3510);
+    /* border-radius: 15px; */
+     border-radius: 15% 5%;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.todo h2 {
+    color: white;
+    font-size: 28px;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 700;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.todo h2 img {
+    width: 35px;
+    margin-left: 10px;
+    border-radius: 10px;
+}
+
+#label {
+    font-size: 22px;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    text-decoration: underline;
+    margin-left: 10px;
+}
+
+#inp {
+    display: flex;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    background: #edeef0;
+ color: black;
+    border-radius: 30px;
+    padding: 8px;
+    margin-top: 8px;
+    height: 50px;
+    align-items: center;
+}
+
+#inp input {
+    flex: 1;
+    border: none;
+    outline: none;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    background: transparent;
+    padding: 10px 15px;
+    font-size: 16px;
+}
+
+#inp button {
+    background: linear-gradient(to top, #8f8665, #3a3510);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 14px 32px;
+    margin-left: 5px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+#inp button:hover {
+  background: linear-gradient(to bottom, #8f8665, #3a3510);
+}
+
+ul li {
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+}
+
+#inp form {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+
+    #inp {
+        height: auto;
+        padding: 6px;
+    }
+
+    #inp form {
+        width: 100%;
+        gap: 8px;
+    }
+
+    #inp button {
+        padding: 12px 24px;
+        font-size: 14px;
+    }
+}
+
+
+/* Mobile (max-width: 576px) */
+@media (max-width: 576px) {
+
+    #inp {
+        padding: 12px;
+        flex-direction: column;
+        height: auto;
+    }
+
+    #inp form {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    #inp input {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    #inp button {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+    }
+}
+
+
+/* Small phones (max-width: 400px) */
+@media (max-width: 400px) {
+    .todo h2 {
+        font-size: 20px;
+    }
+
+    #label {
+        font-size: 16px;
+    }
+
+    #inp button {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
